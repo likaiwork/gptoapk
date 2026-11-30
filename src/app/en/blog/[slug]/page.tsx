@@ -122,6 +122,9 @@ import { enPosts20261127C } from "@/lib/blog/posts-2026-11-27c-en";
 import { enPosts20261128G } from "@/lib/blog/posts-2026-11-28g-en";
 import { enPosts20261128H } from "@/lib/blog/posts-2026-11-28h-en";
 import { enPosts20261128I } from "@/lib/blog/posts-2026-11-28i-en";
+import { enPosts20261130M } from "@/lib/blog/posts-2026-11-30m-en";
+import { enPosts20261130N } from "@/lib/blog/posts-2026-11-30n-en";
+import { enPosts20261130O } from "@/lib/blog/posts-2026-11-30o-en";
 
 interface BlogPost {
   slug: string;
@@ -134,6 +137,9 @@ interface BlogPost {
 }
 
 const posts: BlogPost[] = [
+  ...enPosts20261130M,
+  ...enPosts20261130N,
+  ...enPosts20261130O,
   ...enPosts20261128G,
   ...enPosts20261128H,
   ...enPosts20261128I,

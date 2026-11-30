@@ -233,6 +233,12 @@ import { zhPosts20261128HList } from "@/lib/blog/posts-2026-11-28h-zh";
 import { enPosts20261128HList } from "@/lib/blog/posts-2026-11-28h-en";
 import { zhPosts20261128IList } from "@/lib/blog/posts-2026-11-28i-zh";
 import { enPosts20261128IList } from "@/lib/blog/posts-2026-11-28i-en";
+import { zhPosts20261130MList } from "@/lib/blog/posts-2026-11-30m-zh";
+import { enPosts20261130MList } from "@/lib/blog/posts-2026-11-30m-en";
+import { zhPosts20261130NList } from "@/lib/blog/posts-2026-11-30n-zh";
+import { enPosts20261130NList } from "@/lib/blog/posts-2026-11-30n-en";
+import { zhPosts20261130OList } from "@/lib/blog/posts-2026-11-30o-zh";
+import { enPosts20261130OList } from "@/lib/blog/posts-2026-11-30o-en";
 
 export const metadata: Metadata = {
   title: "Blog - APK Downloader Guides & Tutorials | gptoapk.com",
@@ -257,6 +263,12 @@ interface BlogPost {
 }
 
 const posts: BlogPost[] = [
+  ...zhPosts20261130MList,
+  ...enPosts20261130MList,
+  ...zhPosts20261130NList,
+  ...enPosts20261130NList,
+  ...zhPosts20261130OList,
+  ...enPosts20261130OList,
   ...zhPosts20261128GList,
   ...enPosts20261128GList,
   ...zhPosts20261128HList,

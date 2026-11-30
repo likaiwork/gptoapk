@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-30",
+  "note": "Full 3 zh + 3 en batch for 2026-11-30, generated from scratch. At run start (20:16 +0800) the day was completely blank: .daily-tasks.json still stale at 2026-11-27, no 484+ numbered .md in the SEO source dir (max num 483), no manifest-2026-11-30*.json, no posts-2026-11-30*.tsx, git worktree clean at HEAD=origin/main=c8f4305 (11-28 batch). Numbering starts at 484. Group keys m/n/o were chosen instead of the usual g/h/i because a parallel process began writing a separate 484/en-484 pair with slug top-10-global-apps-apk-download-china-2026 during this run; distinct keys prevent module/variable-name collisions if that flow later registers its own batch. Three fresh zero-collision technical topics verified against all 491 src/lib/blog slugs plus 406 md frontmatter slugs and title-level corpus search, clear of the recent-topic exclusion list (download resume / battery drain / no icon / restricted settings / no GMS / 403-404 / signature verification / permission auto-revoke / rollback-keep-data / compatibility check) and clear of the last six days' topics: (m) INSTALL_FAILED_TEST_ONLY and android:testOnly / INSTALL_ALLOW_TEST / adb install -t installation-channel gate, (n) BOOT_COMPLETED / FLAG_EXCLUDE_STOPPED_PACKAGES / stopped state / LOCKED_BOOT_COMPLETED / Direct Boot / vendor autostart allowlists, (o) Android 14 targetSdk 34 RECEIVER_EXPORTED / RECEIVER_NOT_EXPORTED dynamic registerReceiver SecurityException. Each zh/en pair shares one slug; canonical points to /zh/blog/ and /en/blog/ respectively. Chinese 3041-3236 Han chars, English 2833-3090 words; each article has 5 runnable adb/curl/aapt/openssl-style command blocks, mechanism/version/error tables, a nine-step diagnostic path, 10 numbered FAQ items and 20-30 internal links. All non-new internal links were curl-verified 200 on their own language side before generation; the 4 same-batch cross-links resolve after this deploy. The unrelated parallel 484 pair was left untouched (not rewritten, not deleted, not registered by this run).",
+  "groups": [
+    {
+      "key": "m",
+      "zh": {
+        "file": "484-侧载APK提示INSTALL_FAILED_TEST_ONLY排查.md",
+        "slug": "apk-install-failed-test-only-adb-install-t-flag",
+        "tags": ["INSTALL_FAILED_TEST_ONLY", "android:testOnly", "adb install -t", "INSTALL_ALLOW_TEST", "侧载排查"]
+      },
+      "en": {
+        "file": "en-484-apk-install-failed-test-only-adb-install-t-flag.md",
+        "slug": "apk-install-failed-test-only-adb-install-t-flag",
+        "tags": ["INSTALL_FAILED_TEST_ONLY", "android:testOnly", "adb install -t", "INSTALL_ALLOW_TEST", "sideload troubleshooting"]
+      }
+    },
+    {
+      "key": "n",
+      "zh": {
+        "file": "485-侧载APK开机自启广播收不到排查.md",
+        "slug": "apk-boot-completed-receiver-not-firing-stopped-state",
+        "tags": ["BOOT_COMPLETED", "FLAG_EXCLUDE_STOPPED_PACKAGES", "Direct Boot", "厂商自启动白名单", "侧载排查"]
+      },
+      "en": {
+        "file": "en-485-apk-boot-completed-receiver-not-firing-stopped-state.md",
+        "slug": "apk-boot-completed-receiver-not-firing-stopped-state",
+        "tags": ["BOOT_COMPLETED", "FLAG_EXCLUDE_STOPPED_PACKAGES", "Direct Boot", "vendor autostart whitelist", "sideload troubleshooting"]
+      }
+    },
+    {
+      "key": "o",
+      "zh": {
+        "file": "486-侧载APK动态广播导出标记缺失崩溃排查.md",
+        "slug": "apk-dynamic-receiver-exported-flag-required-android14",
+        "tags": ["RECEIVER_EXPORTED", "RECEIVER_NOT_EXPORTED", "registerReceiver", "targetSdk 34", "侧载排查"]
+      },
+      "en": {
+        "file": "en-486-apk-dynamic-receiver-exported-flag-required-android14.md",
+        "slug": "apk-dynamic-receiver-exported-flag-required-android14",
+        "tags": ["RECEIVER_EXPORTED", "RECEIVER_NOT_EXPORTED", "registerReceiver", "targetSdk 34", "sideload troubleshooting"]
+      }
+    }
+  ]
+}
