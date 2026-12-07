@@ -137,6 +137,16 @@ import { zhPosts20261128I } from "@/lib/blog/posts-2026-11-28i-zh";
 import { zhPosts20261130M } from "@/lib/blog/posts-2026-11-30m-zh";
 import { zhPosts20261130N } from "@/lib/blog/posts-2026-11-30n-zh";
 import { zhPosts20261130O } from "@/lib/blog/posts-2026-11-30o-zh";
+import { zhPosts20261207G } from "@/lib/blog/posts-2026-12-07g-zh";
+import { zhPosts20261201A } from "@/lib/blog/posts-2026-12-01a-zh";
+import { zhPosts20261201B } from "@/lib/blog/posts-2026-12-01b-zh";
+import { zhPosts20261202A } from "@/lib/blog/posts-2026-12-02a-zh";
+import { zhPosts20261202B } from "@/lib/blog/posts-2026-12-02b-zh";
+import { zhPosts20261203A } from "@/lib/blog/posts-2026-12-03a-zh";
+import { zhPosts20261203B } from "@/lib/blog/posts-2026-12-03b-zh";
+import { zhPosts20261204A } from "@/lib/blog/posts-2026-12-04a-zh";
+import { zhPosts20261204B } from "@/lib/blog/posts-2026-12-04b-zh";
+import { zhPosts20261207A } from "@/lib/blog/posts-2026-12-07a-zh";
 import {
   buildBlogBreadcrumbJsonLd,
   buildBlogPostingJsonLd,
@@ -159,6 +169,16 @@ interface BlogPost {
 }
 
 const zhPosts: BlogPost[] = [
+  ...zhPosts20261207G,
+  ...zhPosts20261207A,
+  ...zhPosts20261204A,
+  ...zhPosts20261204B,
+  ...zhPosts20261203A,
+  ...zhPosts20261203B,
+  ...zhPosts20261202A,
+  ...zhPosts20261202B,
+  ...zhPosts20261201A,
+  ...zhPosts20261201B,
   ...zhPosts20261130M,
   ...zhPosts20261130N,
   ...zhPosts20261130O,
