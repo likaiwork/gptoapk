@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-07",
+  "note": "User-requested topical batch for 2026-12-07: global/overseas apps, download channels, why Facebook-family apps cannot connect, and overseas-to-domestic app equivalents. At run start the day already had 2 zh + 2 en from the OpenClaw flow (496/497, group a, commit b242e22) plus a completion pair from a parallel flow (498 device-admin uninstall, group g, commit 705e239) which also repaired both [slug] detail-route registries for the 12-01..12-07 modules. None of those six articles were rewritten. This batch therefore uses group keys h/i/j (a and g occupied) and adds three zh/en pairs on the user's requested themes: (h) the previously written but unconfirmed 487 pair 'Top 10 global apps APK download in China', now confirmed by the user and dated to today with only the date field changed; (i) 499 service availability and compliant alternatives, written with a strictly neutral compliance posture - no bypass method, tool, proxy configuration or policy discussion, only package verification, layer diagnosis and domestic alternatives; (j) 500 overseas-to-domestic equivalents comparison table with package names, feature differences, account migration and safe download sources. Numbering: the parallel flow occupied 498, so new files use 499 and 500; 487 keeps its original number as a reused draft. All three slugs verified zero-collision across 512 src/lib/blog slugs and 422 md frontmatter slugs as well as title-level corpus probes. Each pair shares one slug; canonical points to /zh/blog/ and /en/blog/ respectively. Chinese 4219-4711 Han chars, English 3456-3649 words; each article has mechanism/version/error tables, runnable aapt2 / apksigner / adb / curl command blocks, a nine-step diagnostic path, 10 numbered FAQ items and 17-36 internal links. All non-new internal links were curl-verified 200 on their own language side (a previously 404 link recovered after the parallel flow repaired the detail routes); same-batch cross-links resolve after this deploy.",
+  "groups": [
+    {
+      "key": "h",
+      "zh": {
+        "file": "487-海外十大热门应用国内下载指南.md",
+        "slug": "top-10-global-apps-apk-download-china-2026",
+        "tags": ["海外应用", "APK下载", "包名核验", "签名校验", "侧载排障"]
+      },
+      "en": {
+        "file": "en-487-top-10-global-apps-apk-download-china-2026.md",
+        "slug": "top-10-global-apps-apk-download-china-2026",
+        "tags": ["global apps", "APK download", "package name", "signature verification", "sideloading"]
+      }
+    },
+    {
+      "key": "i",
+      "zh": {
+        "file": "499-海外应用装上后连不上服务器排查.md",
+        "slug": "why-facebook-instagram-not-accessible-in-china-service-availability",
+        "tags": ["海外应用", "服务可用性", "APK核验", "包名校验", "合规替代"]
+      },
+      "en": {
+        "file": "en-499-why-facebook-instagram-not-accessible-in-china-service-availability.md",
+        "slug": "why-facebook-instagram-not-accessible-in-china-service-availability",
+        "tags": ["global apps", "service availability", "APK verification", "package name check", "compliant alternatives"]
+      }
+    },
+    {
+      "key": "j",
+      "zh": {
+        "file": "500-海外应用与国内同类应用对照表.md",
+        "slug": "overseas-apps-chinese-equivalents-comparison-2026",
+        "tags": ["海外应用", "国内替代", "包名核验", "账号迁移", "APK安全"]
+      },
+      "en": {
+        "file": "en-500-overseas-apps-chinese-equivalents-comparison-2026.md",
+        "slug": "overseas-apps-chinese-equivalents-comparison-2026",
+        "tags": ["global apps", "Chinese alternatives", "package name check", "account migration", "APK security"]
+      }
+    }
+  ]
+}
