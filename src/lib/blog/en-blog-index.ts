@@ -157,10 +157,14 @@ import { enPosts20261208AList } from "@/lib/blog/posts-2026-12-08a-en";
 import { enPosts20261208BList } from "@/lib/blog/posts-2026-12-08b-en";
 import { enPosts20261209AList } from "@/lib/blog/posts-2026-12-09a-en";
 import { enPosts20261209BList } from "@/lib/blog/posts-2026-12-09b-en";
+import { enPosts20261210AList } from "@/lib/blog/posts-2026-12-10a-en";
+import { enPosts20261210BList } from "@/lib/blog/posts-2026-12-10b-en";
 
 export type EnBlogMeta = EnBlogCatalogEntry;
 
 const MODULE_LISTS: EnBlogMeta[][] = [
+  enPosts20261210AList,
+  enPosts20261210BList,
   enPosts20261209AList,
   enPosts20261209BList,
   enPosts20261208AList,

@@ -165,10 +165,14 @@ import { zhPosts20261208AList } from "@/lib/blog/posts-2026-12-08a-zh";
 import { zhPosts20261208BList } from "@/lib/blog/posts-2026-12-08b-zh";
 import { zhPosts20261209AList } from "@/lib/blog/posts-2026-12-09a-zh";
 import { zhPosts20261209BList } from "@/lib/blog/posts-2026-12-09b-zh";
+import { zhPosts20261210AList } from "@/lib/blog/posts-2026-12-10a-zh";
+import { zhPosts20261210BList } from "@/lib/blog/posts-2026-12-10b-zh";
 
 export type ZhBlogMeta = ZhBlogCatalogEntry;
 
 const MODULE_LISTS: ZhBlogMeta[][] = [
+  zhPosts20261210AList,
+  zhPosts20261210BList,
   zhPosts20261209AList,
   zhPosts20261209BList,
   zhPosts20261208AList,
