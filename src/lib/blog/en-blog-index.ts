@@ -165,10 +165,12 @@ import { enPosts20261214AList } from "@/lib/blog/posts-2026-12-14a-en";
 import { enPosts20261214BList } from "@/lib/blog/posts-2026-12-14a-en";
 import { enPosts20261215AList } from "@/lib/blog/posts-2026-12-15a-en";
 import { enPosts20261215BList } from "@/lib/blog/posts-2026-12-15b-en";
+import { enPosts20261215GList } from "@/lib/blog/posts-2026-12-15g-en";
 
 export type EnBlogMeta = EnBlogCatalogEntry;
 
 const MODULE_LISTS: EnBlogMeta[][] = [
+  enPosts20261215GList,
   enPosts20261215AList,
   enPosts20261215BList,
   enPosts20261214AList,

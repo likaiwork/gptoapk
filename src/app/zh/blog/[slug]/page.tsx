@@ -150,6 +150,19 @@ import { zhPosts20261207A } from "@/lib/blog/posts-2026-12-07a-zh";
 import { zhPosts20261207H } from "@/lib/blog/posts-2026-12-07h-zh";
 import { zhPosts20261207I } from "@/lib/blog/posts-2026-12-07i-zh";
 import { zhPosts20261207J } from "@/lib/blog/posts-2026-12-07j-zh";
+import { zhPosts20261208AList } from "@/lib/blog/posts-2026-12-08a-zh";
+import { zhPosts20261208BList } from "@/lib/blog/posts-2026-12-08b-zh";
+import { zhPosts20261209AList } from "@/lib/blog/posts-2026-12-09a-zh";
+import { zhPosts20261209BList } from "@/lib/blog/posts-2026-12-09b-zh";
+import { zhPosts20261210AList } from "@/lib/blog/posts-2026-12-10a-zh";
+import { zhPosts20261210BList } from "@/lib/blog/posts-2026-12-10b-zh";
+import { zhPosts20261211AList } from "@/lib/blog/posts-2026-12-11a-zh";
+import { zhPosts20261211BList } from "@/lib/blog/posts-2026-12-11b-zh";
+import { zhPosts20261214A } from "@/lib/blog/posts-2026-12-14a-zh";
+import { zhPosts20261214B } from "@/lib/blog/posts-2026-12-14a-zh";
+import { zhPosts20261215A } from "@/lib/blog/posts-2026-12-15a-zh";
+import { zhPosts20261215B } from "@/lib/blog/posts-2026-12-15b-zh";
+import { zhPosts20261215G } from "@/lib/blog/posts-2026-12-15g-zh";
 import {
   buildBlogBreadcrumbJsonLd,
   buildBlogPostingJsonLd,
@@ -172,6 +185,19 @@ interface BlogPost {
 }
 
 const zhPosts: BlogPost[] = [
+  ...zhPosts20261215G,
+  ...zhPosts20261215A,
+  ...zhPosts20261215B,
+  ...zhPosts20261214A,
+  ...zhPosts20261214B,
+  ...zhPosts20261211AList,
+  ...zhPosts20261211BList,
+  ...zhPosts20261210AList,
+  ...zhPosts20261210BList,
+  ...zhPosts20261209AList,
+  ...zhPosts20261209BList,
+  ...zhPosts20261208AList,
+  ...zhPosts20261208BList,
   ...zhPosts20261207H,
   ...zhPosts20261207I,
   ...zhPosts20261207J,
