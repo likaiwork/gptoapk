@@ -165,6 +165,8 @@ import { zhPosts20261215B } from "@/lib/blog/posts-2026-12-15b-zh";
 import { zhPosts20261215G } from "@/lib/blog/posts-2026-12-15g-zh";
 import { zhPosts20261216A } from "@/lib/blog/posts-2026-12-16a-zh";
 import { zhPosts20261216B } from "@/lib/blog/posts-2026-12-16b-zh";
+import { zhPosts20261217A } from "@/lib/blog/posts-2026-12-17a-zh";
+import { zhPosts20261217B } from "@/lib/blog/posts-2026-12-17b-zh";
 import {
   buildBlogBreadcrumbJsonLd,
   buildBlogPostingJsonLd,
@@ -187,6 +189,8 @@ interface BlogPost {
 }
 
 const zhPosts: BlogPost[] = [
+  ...zhPosts20261217A,
+  ...zhPosts20261217B,
   ...zhPosts20261216A,
   ...zhPosts20261216B,
   ...zhPosts20261215G,
